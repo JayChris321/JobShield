@@ -1,0 +1,13 @@
+{
+  "name": "JobShield",
+  "short_name": "JobShield",
+  "description": "Check job adverts for scam warning signs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0d0e",
+  "theme_color": "#0d0d0e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
